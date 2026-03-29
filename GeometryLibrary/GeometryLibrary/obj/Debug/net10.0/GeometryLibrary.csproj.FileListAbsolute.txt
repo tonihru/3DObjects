@@ -9,3 +9,15 @@
 /Users/antonia/Desktop/Uni/FH Bachelor/FH BCC/SS26/C#/GeometryLibrary/GeometryLibrary/obj/Debug/net10.0/refint/GeometryLibrary.dll
 /Users/antonia/Desktop/Uni/FH Bachelor/FH BCC/SS26/C#/GeometryLibrary/GeometryLibrary/obj/Debug/net10.0/GeometryLibrary.pdb
 /Users/antonia/Desktop/Uni/FH Bachelor/FH BCC/SS26/C#/GeometryLibrary/GeometryLibrary/obj/Debug/net10.0/ref/GeometryLibrary.dll
+/Users/antonia/Desktop/Uni/FH Bachelor/FH BCC/SS26/C#/3DObjects/GeometryLibrary/GeometryLibrary/bin/Debug/net10.0/GeometryLibrary.deps.json
+/Users/antonia/Desktop/Uni/FH Bachelor/FH BCC/SS26/C#/3DObjects/GeometryLibrary/GeometryLibrary/bin/Debug/net10.0/GeometryLibrary.dll
+/Users/antonia/Desktop/Uni/FH Bachelor/FH BCC/SS26/C#/3DObjects/GeometryLibrary/GeometryLibrary/bin/Debug/net10.0/GeometryLibrary.pdb
+/Users/antonia/Desktop/Uni/FH Bachelor/FH BCC/SS26/C#/3DObjects/GeometryLibrary/GeometryLibrary/obj/Debug/net10.0/GeometryLibrary.GeneratedMSBuildEditorConfig.editorconfig
+/Users/antonia/Desktop/Uni/FH Bachelor/FH BCC/SS26/C#/3DObjects/GeometryLibrary/GeometryLibrary/obj/Debug/net10.0/GeometryLibrary.AssemblyInfoInputs.cache
+/Users/antonia/Desktop/Uni/FH Bachelor/FH BCC/SS26/C#/3DObjects/GeometryLibrary/GeometryLibrary/obj/Debug/net10.0/GeometryLibrary.AssemblyInfo.cs
+/Users/antonia/Desktop/Uni/FH Bachelor/FH BCC/SS26/C#/3DObjects/GeometryLibrary/GeometryLibrary/obj/Debug/net10.0/GeometryLibrary.csproj.CoreCompileInputs.cache
+/Users/antonia/Desktop/Uni/FH Bachelor/FH BCC/SS26/C#/3DObjects/GeometryLibrary/GeometryLibrary/obj/Debug/net10.0/GeometryLibrary.sourcelink.json
+/Users/antonia/Desktop/Uni/FH Bachelor/FH BCC/SS26/C#/3DObjects/GeometryLibrary/GeometryLibrary/obj/Debug/net10.0/GeometryLibrary.dll
+/Users/antonia/Desktop/Uni/FH Bachelor/FH BCC/SS26/C#/3DObjects/GeometryLibrary/GeometryLibrary/obj/Debug/net10.0/refint/GeometryLibrary.dll
+/Users/antonia/Desktop/Uni/FH Bachelor/FH BCC/SS26/C#/3DObjects/GeometryLibrary/GeometryLibrary/obj/Debug/net10.0/GeometryLibrary.pdb
+/Users/antonia/Desktop/Uni/FH Bachelor/FH BCC/SS26/C#/3DObjects/GeometryLibrary/GeometryLibrary/obj/Debug/net10.0/ref/GeometryLibrary.dll

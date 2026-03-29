@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/antonia/Desktop/Uni/FH Bachelor/FH BCC/SS26/C#/GeometryLibrary/GeometryLibrary/GeometryLibrary.csproj",
+      "projectUniqueName": "/Users/antonia/Desktop/Uni/FH Bachelor/FH BCC/SS26/C#/3DObjects/GeometryLibrary/GeometryLibrary/GeometryLibrary.csproj",
       "projectName": "GeometryLibrary",
-      "projectPath": "/Users/antonia/Desktop/Uni/FH Bachelor/FH BCC/SS26/C#/GeometryLibrary/GeometryLibrary/GeometryLibrary.csproj",
+      "projectPath": "/Users/antonia/Desktop/Uni/FH Bachelor/FH BCC/SS26/C#/3DObjects/GeometryLibrary/GeometryLibrary/GeometryLibrary.csproj",
       "packagesPath": "/Users/antonia/.nuget/packages/",
-      "outputPath": "/Users/antonia/Desktop/Uni/FH Bachelor/FH BCC/SS26/C#/GeometryLibrary/GeometryLibrary/obj/",
+      "outputPath": "/Users/antonia/Desktop/Uni/FH Bachelor/FH BCC/SS26/C#/3DObjects/GeometryLibrary/GeometryLibrary/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/Users/antonia/.nuget/NuGet/NuGet.Config"
