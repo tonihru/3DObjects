@@ -29,33 +29,34 @@ public abstract class Shape : IComparable<Shape>
         return this.Volume().CompareTo(other.Volume());
     }
 
+    
     public static CompositeShape operator +(Shape a, Shape b)
-{
-    CompositeShape result = new CompositeShape();
+    {
+        CompositeShape result = new CompositeShape();
 
-    // If a is already CompositeShape → unpack it
-    if (a is CompositeShape compA)
-    {
-        foreach (var s in compA.GetShapes())
-            result.AddShape(s);
-    }
-    else
-    {
-        result.AddShape(a);
-    }
+        // If a is already CompositeShape -> unpack it, so the index doesn't turn out negative
+        if (a is CompositeShape compA)
+        {
+            foreach (var s in compA.GetShapes())
+                result.AddShape(s);
+        }
+        else
+        {
+            result.AddShape(a);
+        }
 
-    // Same for b
-    if (b is CompositeShape compB)
-    {
-        foreach (var s in compB.GetShapes())
-            result.AddShape(s);
-    }
-    else
-    {
-        result.AddShape(b);
-    }
+        // Same for b
+        if (b is CompositeShape compB)
+        {
+            foreach (var s in compB.GetShapes())
+                result.AddShape(s);
+        }
+        else
+        {
+            result.AddShape(b);
+        }
 
-    return result;
+        return result;
 }
     
 }
