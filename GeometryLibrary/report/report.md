@@ -17,8 +17,8 @@ I made the console output look a bit nicer than just having a list of labels and
 ## Discussion/Conclusion
 I had some trouble with the CompositeShape and its subsequent sorting. Whenever I added more than two shapes together, the index of the returned shape would be negative. I made a logical error here - instead of, for example, cyl1 + tet1 + cub1 = CompositeShape, the program would calculate it like this: (cyl1 + cyl2) + cub1, which made the list look like this: [(CompositeShape containing cyl1 + tet1), cub1]. So when I searched for the cylinder, it would return an error, since they were nested inside the CompositeShape and not directly in the list, thus returning an index of -1.
 
-## Work with: 
--------
+## Diagram: 
+![Class Diagram](/ShapeDiagram.png)
 
 ## References: 
 -------
